@@ -21,4 +21,26 @@ kuteb_language = {
     "breathe": "ija",
     "burn": "twitæn",
     "child": "mbái"
+},
+edo_dict = {
+    'hello': 'koyo',
+    'good morning': 'obowie',
+    'good afternoon': 'obavan',
+    'good evening': 'obota',
+    'thank you': 'u ru ese',
+    'please': 'biko',
+    'yes': 'een',
+    'no': 'eo',
+    'water': 'amen',
+    'food': 'evbare',
+    'friend': 'ose',
+    'family': 'egbee',
+    'house': 'owa',
+    'school': 'ewe',
+    'book': 'ebe',
+    'pen': 'ebe-igben',
+    'money': 'igho',
+    'car': 'moto',
+    'market': 'eki',
+    'name': 'eni'
 }
